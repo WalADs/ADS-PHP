@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Streaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Simulador de Planos de Streaming</h1>
+
+        <form action="processa.php" method="POST">
+
+            <label for="nome">Nome do cliente:</label>
+            <input type="text" id="nome" name="nome" required>
+            
+            <label for="plano">Escolha seu plano:</label>
+
+            <select id="plano" name="plano" required>
+                <option value="">Selecione um plano</option>
+                <option value="B">
+                    B - Básico | R$ 19,90 | 1 tela | HD
+                </option>
+                <option value="P">
+                    P - Padrão | R$ 34,90 | 2 telas | Full HD
+                </option>
+                <option value="R">
+                    R - Premium | R$ 49,90 | 4 telas | 4K
+                </option>
+                <option value="F">
+                    F - Família | R$ 59,90 | 6 telas | 4K
+                </option>
+            </select>
+
+            <p>Forma de pagamento:</p>
+
+            <label>
+                <input type="radio" name="pagamento" value="mensal" required>
+                Mensal
+            </label>
+
+            <label>
+                <input type="radio" name="pagamento" value="semestral">
+                Semestral
+            </label>
+
+            <label>
+                <input type="radio" name="pagamento" value="anual">
+                Anual
+            </label>
+
+            <button type="submit">Simular</button>
+
+        </form>
+    </main>
+
+</body>
+</html>
