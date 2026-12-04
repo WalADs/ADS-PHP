@@ -1,16 +1,25 @@
-ADS-PHP
+# ADS-PHP
+
 Exercícios de Programação Web desenvolvidos para a disciplina de Programação Web do curso de Análise e Desenvolvimento de Sistemas da FATEC Taubaté.
-Objetivo
+
+## Objetivo
+
 Este repositório reúne exercícios práticos desenvolvidos utilizando:
-·	HTML5
-·	CSS3
-·	PHP
-·	Git
-·	GitHub
-·	Visual Studio Code
+
+- HTML5
+- CSS3
+- PHP
+- Git
+- GitHub
+- Visual Studio Code
+
 O objetivo é praticar os fundamentos da linguagem PHP apresentados em aula.
 
-Estrutura do Projeto
+---
+
+## Estrutura do Projeto
+
+```text
 ADS-PHP
 │
 ├── Ex01
@@ -37,110 +46,190 @@ ADS-PHP
     ├── index.html
     ├── processa.php
     └── style.css
+```
 
 Cada pasta representa um exercício independente.
 
-Descrição dos Exercícios
-Ex01 - Situação Acadêmica
+---
+
+## Descrição dos Exercícios
+
+### Ex01 - Situação Acadêmica
+
 Conceitos utilizados:
-·	if
-·	else if
-·	else
-·	Formulários HTML
-·	Cálculo de média ponderada
 
-Ex02 - Streaming
+- if
+- else if
+- else
+- Formulários HTML
+- Cálculo de média ponderada
+
+---
+
+### Ex02 - Streaming
+
 Conceitos utilizados:
-·	switch
-·	case
-·	break
-·	Cálculo de descontos
 
-Ex03 - Simulador de Investimento
+- switch
+- case
+- break
+- Cálculo de descontos
+
+---
+
+### Ex03 - Simulador de Investimento
+
 Conceitos utilizados:
-·	for
-·	Acumulação de valores
-·	Tabelas HTML
 
-Ex04 - Sequência de Collatz
+- for
+- Acumulação de valores
+- Tabelas HTML
+
+---
+
+### Ex04 - Sequência de Collatz
+
 Conceitos utilizados:
-·	while
-·	Operadores matemáticos
-·	Estruturas condicionais
 
-Ex05 - Relatório de Vendas
+- while
+- Operadores matemáticos
+- Estruturas condicionais
+
+---
+
+### Ex05 - Relatório de Vendas
+
 Conceitos utilizados:
-·	for
-·	if/else
-·	Vetores
-·	Relatórios
 
-Tecnologias Utilizadas
-·	HTML5
-·	CSS3
-·	PHP 8+
-·	Git
-·	GitHub
-·	Visual Studio Code
+- for
+- if/else
+- Vetores
+- Relatórios
 
-Como Clonar o Projeto
+---
+
+# Tecnologias Utilizadas
+
+- HTML5
+- CSS3
+- PHP 8+
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+# Como Clonar o Projeto
+
 Execute:
+
+```bash
 git clone https://github.com/WalADS/ADS-PHP.git
+```
 
 Entre na pasta:
+
+```bash
 cd ADS-PHP
+```
 
 Abra no VS Code:
+
+```bash
 code .
+```
 
+---
 
-Como Executar
-Requisitos
+# Como Executar
+
+## Requisitos
+
 Instalar:
-·	PHP 8 ou superior
-·	Git
-·	Visual Studio Code
+
+- PHP 8 ou superior
+- Git
+- Visual Studio Code
+
 Verificar instalação do PHP:
+
+```bash
 php -v
+```
 
+---
 
-Executando um Exercício
+## Executando um Exercício
+
 Exemplo:
+
+```bash
 cd Ex01
+```
 
 Iniciar o servidor PHP:
+
+```bash
 php -S localhost:8000
+```
 
 Abrir no navegador:
+
+```text
 http://localhost:8000
+```
 
+---
 
-Fluxo de Trabalho para Colaboração
+# Fluxo de Trabalho para Colaboração
+
 Antes de começar:
+
+```bash
 git pull
+```
 
 Após realizar alterações:
+
+```bash
 git add .
+```
 
+```bash
 git commit -m "Descrição da alteração"
+```
 
+```bash
 git push
+```
 
+---
 
-Compartilhamento
+# Compartilhamento
+
 Para permitir colaboração:
-1.	Acesse o repositório no GitHub.
-2.	Clique em Settings.
-3.	Clique em Collaborators.
-4.	Adicione o usuário GitHub do integrante.
-5.	O convite deve ser aceito pelo colaborador.
+
+1. Acesse o repositório no GitHub.
+2. Clique em Settings.
+3. Clique em Collaborators.
+4. Adicione o usuário GitHub do integrante.
+5. O convite deve ser aceito pelo colaborador.
+
 Após aceito, o colaborador poderá:
-·	Clonar
-·	Alterar
-·	Commitar
-·	Enviar alterações
+
+- Clonar
+- Alterar
+- Commitar
+- Enviar alterações
+
 diretamente para este projeto.
 
-Alunos:
+---
 
+# ALunos
 
+Walter Pereira
+
+FATEC Taubaté
+
+Curso: Análise e Desenvolvimento de Sistemas
