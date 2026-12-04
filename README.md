@@ -1,240 +1,54 @@
-# ADS-PHP
+# Lista de Exercícios Final — Programação Web
 
-Exercícios de Programação Web desenvolvidos para a disciplina de Programação Web do curso de Análise e Desenvolvimento de Sistemas da FATEC Taubaté.
+Repositório com exercícios práticos de **Programação Web**, desenvolvidos em PHP como parte das atividades da disciplina do curso de Análise e Desenvolvimento de Sistemas da FATEC Taubaté.
 
-## Objetivo
-
-Este repositório reúne exercícios práticos desenvolvidos utilizando:
-
-- HTML5
-- CSS3
-- PHP
-- Git
-- GitHub
-- Visual Studio Code
-
-O objetivo é praticar os fundamentos da linguagem PHP apresentados em aula.
-
----
-
-## Estrutura do Projeto
-
-```text
-ADS-PHP
-│
-├── Ex01
-│   ├── index.html
-│   ├── processa.php
-│   └── style.css
-│
-├── Ex02
-│   ├── index.html
-│   ├── processa.php
-│   └── style.css
-│
-├── Ex03
-│   ├── index.html
-│   ├── processa.php
-│   └── style.css
-│
-├── Ex04
-│   ├── index.html
-│   ├── processa.php
-│   └── style.css
-│
-└── Ex05
-    ├── index.html
-    ├── processa.php
-    └── style.css
-```
-
-Cada pasta representa um exercício independente.
-
----
-
-## Descrição dos Exercícios
-
-### Ex01 - Situação Acadêmica
-
-Conceitos utilizados:
-
-- if
-- else if
-- else
-- Formulários HTML
-- Cálculo de média ponderada
-
----
-
-### Ex02 - Streaming
-
-Conceitos utilizados:
-
-- switch
-- case
-- break
-- Cálculo de descontos
-
----
-
-### Ex03 - Simulador de Investimento
-
-Conceitos utilizados:
-
-- for
-- Acumulação de valores
-- Tabelas HTML
-
----
-
-### Ex04 - Sequência de Collatz
-
-Conceitos utilizados:
-
-- while
-- Operadores matemáticos
-- Estruturas condicionais
-
----
-
-### Ex05 - Relatório de Vendas
-
-Conceitos utilizados:
-
-- for
-- if/else
-- Vetores
-- Relatórios
-
----
-
-# Tecnologias Utilizadas
+## Tecnologias
 
 - HTML5
 - CSS3
 - PHP 8+
-- Git
-- GitHub
-- Visual Studio Code
 
----
+## Estrutura do Projeto
 
-# Como Clonar o Projeto
+```text
+ADS-PHP/
+├── Ex01/
+├── Ex02/
+├── Ex03/
+├── Ex04/
+└── Ex05/
+```
 
-Execute:
+Cada pasta contém os arquivos correspondentes a um exercício, com formulário HTML, processamento PHP e estilização CSS.
+
+## Como executar
+
+**1. Clonar o repositório:**
 
 ```bash
 git clone https://github.com/WalADS/ADS-PHP.git
 ```
 
-Entre na pasta:
+**2. Acessar a pasta do exercício desejado:**
 
 ```bash
-cd ADS-PHP
+cd ADS-PHP/Ex02
 ```
 
-Abra no VS Code:
-
-```bash
-code .
-```
-
----
-
-# Como Executar
-
-## Requisitos
-
-Instalar:
-
-- PHP 8 ou superior
-- Git
-- Visual Studio Code
-
-Verificar instalação do PHP:
-
-```bash
-php -v
-```
-
----
-
-## Executando um Exercício
-
-Exemplo:
-
-```bash
-cd Ex01
-```
-
-Iniciar o servidor PHP:
+**3. Iniciar o servidor PHP:**
 
 ```bash
 php -S localhost:8000
 ```
 
-Abrir no navegador:
+**4. Abrir no navegador:**
 
-```text
-http://localhost:8000
-```
+`http://localhost:8000`
 
----
+Para executar outro exercício, basta acessar sua respectiva pasta e iniciar o servidor novamente.
 
-# Fluxo de Trabalho para Colaboração
+## Integrantes
 
-Antes de começar:
-
-```bash
-git pull
-```
-
-Após realizar alterações:
-
-```bash
-git add .
-```
-
-```bash
-git commit -m "Descrição da alteração"
-```
-
-```bash
-git push
-```
-
----
-
-# Compartilhamento
-
-Para permitir colaboração:
-
-1. Acesse o repositório no GitHub.
-2. Clique em Settings.
-3. Clique em Collaborators.
-4. Adicione o usuário GitHub do integrante.
-5. O convite deve ser aceito pelo colaborador.
-
-Após aceito, o colaborador poderá:
-
-- Clonar
-- Alterar
-- Commitar
-- Enviar alterações
-
-diretamente para este projeto.
-
----
-
-## 👥 Integrantes do grupo
-
-- **[Alvaro Giovanni](https://github.com/alvaroqzdev)**
-- **[Geovana Messias](https://github.com/gehlopesmessias)**
-- **[Kelvin Adriel](https://github.com/KelvinAdriel)**
-- **[Maiara Borsatti](https://github.com/maiaraborsatti)**
-- **[Walter Pereira](https://github.com/WalADs)**
-- **[William Silva](https://github.com/williamsilvajj)**
-
-
-
-Curso: Análise e Desenvolvimento de Sistemas
+- [Kelvin Adriel](https://github.com/KelvinAdriel)
+- [Maiara Borsatti](https://github.com/maiaraborsatti)
+- [Walter Pereira](https://github.com/WalADs)
