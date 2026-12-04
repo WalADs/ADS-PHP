@@ -228,8 +228,6 @@ diretamente para este projeto.
 
 # ALunos
 
-Walter Pereira
 
-FATEC Taubaté
 
 Curso: Análise e Desenvolvimento de Sistemas
