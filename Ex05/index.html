@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Relatório Semestral de Vendas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Relatório Semestral de Vendas</h1>
+
+        <form action="processa.php" method="POST">
+
+            <label for="vendedor">Nome do vendedor:</label>
+            <input
+                type="text"
+                id="vendedor"
+                name="vendedor"
+                required
+            >
+
+            <label for="meta">Meta mensal (R$):</label>
+            <input
+                type="number"
+                id="meta"
+                name="meta"
+                min="0.01"
+                step="0.01"
+                required
+            >
+
+            <h2>Vendas por mês</h2>
+
+            <div id="campos-vendas"></div>
+
+            <button type="submit">
+                Gerar relatório
+            </button>
+
+        </form>
+
+    </div>
+
+    <script>
+        // Lista dos meses do semestre
+        const meses = [
+            "Janeiro",
+            "Fevereiro",
+            "Março",
+            "Abril",
+            "Maio",
+            "Junho"
+        ];
+
+        const campos = document.getElementById("campos-vendas");
+
+        // Gera um campo de venda para cada mês
+        for (let i = 0; i < meses.length; i++) {
+
+            campos.innerHTML += `
+                <label for="venda-${i}">${meses[i]} (R$):</label>
+
+                <input
+                    type="number"
+                    id="venda-${i}"
+                    name="vendas[]"
+                    min="0"
+                    step="0.01"
+                    required
+                >
+            `;
+        }
+    </script>
+
+</body>
+</html>
