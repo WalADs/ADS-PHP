@@ -227,7 +227,12 @@ diretamente para este projeto.
 ---
 
 # Alunos
-
+Alvaro Giovanni
+Geovana Messias
+Kelvin Adriel
+Maiara Borsatti
+Walter Pereira
+William Silva
 Walter B. Pereira
 
 
