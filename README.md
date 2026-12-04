@@ -226,8 +226,9 @@ diretamente para este projeto.
 
 ---
 
-# ALunos
+# Alunos
 
+Walter B. Pereira
 
 
 Curso: Análise e Desenvolvimento de Sistemas
