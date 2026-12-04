@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Situação Acadêmica</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Situação Acadêmica</h1>
+
+        <form action="processa.php" method="post">
+
+            <label>Nome:</label>
+            <input type="text" name="nome" required>
+
+            <label>Nota P1:</label>
+            <input
+                type="number"
+                step="0.01"
+                min="0"
+                max="10"
+                name="p1"
+                required>
+
+            <label>Nota P2:</label>
+            <input
+                type="number"
+                step="0.01"
+                min="0"
+                max="10"
+                name="p2"
+                required>
+
+            <label>Trabalho:</label>
+            <input
+                type="number"
+                step="0.01"
+                min="0"
+                max="10"
+                name="trab"
+                required>
+
+            <label>Frequência:</label>
+            <input
+                type="number"
+                min="0"
+                max="100"
+                name="freq"
+                required>
+
+            <button type="submit">
+                Calcular
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
