@@ -226,14 +226,15 @@ diretamente para este projeto.
 
 ---
 
-# Alunos
-Alvaro Giovanni
-Geovana Messias
-Kelvin Adriel
-Maiara Borsatti
-Walter Pereira
-William Silva
-Walter B. Pereira
+## 👥 Integrantes do grupo
+
+- **[Alvaro Giovanni](https://github.com/alvaroqzdev)**
+- **[Geovana Messias](https://github.com/gehlopesmessias)**
+- **[Kelvin Adriel](https://github.com/KelvinAdriel)**
+- **[Maiara Borsatti](https://github.com/maiaraborsatti)**
+- **[Walter Pereira](https://github.com/WalADs)**
+- **[William Silva](https://github.com/williamsilvajj)**
+
 
 
 Curso: Análise e Desenvolvimento de Sistemas
