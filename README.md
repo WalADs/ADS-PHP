@@ -32,7 +32,7 @@ git clone https://github.com/WalADS/ADS-PHP.git
 **2. Acessar a pasta do exercício desejado:**
 
 ```bash
-cd ADS-PHP/Ex02
+cd ADS-PHP/Ex01
 ```
 
 **3. Iniciar o servidor PHP:**
@@ -43,7 +43,7 @@ php -S localhost:8000
 
 **4. Abrir no navegador:**
 
-`http://localhost:8000`
+`[http://localhost:8000](http://localhost:8000)
 
 Para executar outro exercício, basta acessar sua respectiva pasta e iniciar o servidor novamente.
 
